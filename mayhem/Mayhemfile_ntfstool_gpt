@@ -1,0 +1,10 @@
+project: savantenvs/ntfstool
+target: ntfstool_gpt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ntfstool_gpt/testsuite
+cmds:
+  - cmd: /mayhem/ntfstool_cli gpt image=input.img
+    filepath: input.img
+    afl: true
+    timeout: 10

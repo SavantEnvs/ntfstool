@@ -1,0 +1,44 @@
+disk virtual=1 volumes=1
+volume offset=0 fs=NTFS
+record 0 name=$MFT size=27648
+record 1 name=$MFTMirr size=4096
+record 2 name=$LogFile size=262144
+record 3 name=$Volume size=0
+record 4 name=$AttrDef size=2560
+record 5 name=. size=0
+  entry 4 $AttrDef
+  entry 8 $BadClus
+  entry 6 $Bitmap
+  entry 7 $Boot
+  entry 11 $Extend
+  entry 2 $LogFile
+  entry 0 $MFT
+  entry 1 $MFTMirr
+  entry 9 $Secure
+  entry 10 $UpCase
+  entry 3 $Volume
+  entry 5 .
+record 6 name=$Bitmap size=280
+record 7 name=$Boot size=8192
+record 8 name=$BadClus size=0 ads=$Bad
+record 9 name=$Secure size=0 ads=$SDS
+record 10 name=$UpCase size=131072 ads=$Info
+record 11 name=$Extend size=0
+  entry 25 $ObjId
+  entry 24 $Quota
+  entry 26 $Reparse
+record 12 name= size=0
+record 13 name= size=0
+record 14 name= size=0
+record 15 name= size=0
+record 16 name= size=0
+record 17 name= size=0
+record 18 name= size=0
+record 19 name= size=0
+record 20 name= size=0
+record 21 name= size=0
+record 22 name= size=0
+record 23 name= size=0
+record 24 name=$Quota size=0
+record 25 name=$ObjId size=0
+record 26 name=$Reparse size=0

@@ -1,0 +1,10 @@
+project: savantenvs/ntfstool
+target: ntfstool_streams
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ntfstool_streams/testsuite
+cmds:
+  - cmd: /mayhem/ntfstool_cli streams volume=0 inode=9 image=input.img
+    filepath: input.img
+    afl: true
+    timeout: 10

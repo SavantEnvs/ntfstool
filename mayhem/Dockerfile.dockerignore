@@ -1,0 +1,3 @@
+# Build outputs from a local run of mayhem/build.sh; the image rebuilds them.
+mayhem/build/
+ctrf-report.json

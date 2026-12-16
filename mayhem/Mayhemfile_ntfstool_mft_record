@@ -1,0 +1,10 @@
+project: savantenvs/ntfstool
+target: ntfstool_mft_record
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ntfstool_mft_record/testsuite
+cmds:
+  - cmd: /mayhem/ntfstool_cli mft.record volume=0 inode=0 image=input.img
+    filepath: input.img
+    afl: true
+    timeout: 10

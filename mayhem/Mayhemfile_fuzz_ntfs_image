@@ -1,0 +1,9 @@
+project: savantenvs/ntfstool
+target: fuzz_ntfs_image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ntfs_image/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ntfs_image
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,10 @@
+project: savantenvs/ntfstool
+target: ntfstool_logfile_dump
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ntfstool_logfile_dump/testsuite
+cmds:
+  - cmd: /mayhem/ntfstool_cli logfile.dump volume=0 output=out.csv image=input.img
+    filepath: input.img
+    afl: true
+    timeout: 10
